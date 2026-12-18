@@ -113,3 +113,7 @@ https://petem379-cmd.github.io/ysp/gsws.m3u8
 https://petem379-cmd.github.io/ysp/qhws.m3u8
 #EXTINF:-1,西藏卫视
 https://petem379-cmd.github.io/ysp/xizangws.m3u8
+#EXTINF:-1,CETV-1
+https://petem379-cmd.github.io/ysp/cetv1.m3u8
+#EXTINF:-1,国学频道
+https://petem379-cmd.github.io/ysp/guoxue.m3u8
